@@ -188,12 +188,10 @@ const Dashboard = () => {
           { label: "User Referred Users", value: userReferredUsers || 0 },
           { label: "User Income", value: `${userIncome || 0} USDT` },
           { label: "User Auto Pool Pay Received", value: userAutoPoolPayReceived || 0 },
-          { label: "User Missed Pool Payment", value: userMissedPoolPayment || 0 },
+          
           { label: "User Autopool Pay Reciever", value: userAutopoolPayReciever || 0 },
-          { label: "User Level Income Received", value: userLevelIncomeReceived || 0 },
-          { label: "Reward Win", value: rewardWin || 0 },
-          { label: "Reg Time", value: regTime || 0 },
-          { label: "User Income Missed", value: userIncomeMissed || 0 }
+          { label: "User Level Income Received", value: userLevelIncomeReceived || 0 }
+          
         ].map((item, index) => (
           <div key={index} className="col-lg-4 col-md-6 col-sm-12 grid-margin">
             <div className="card">
